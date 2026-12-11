@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vick's Centro de Beleza e Estética · Espírito Santo do Pinhal</title>
+<meta name="description" content="Cabelo, maquiagem, unhas e dia da noiva no centro de Espírito Santo do Pinhal. Agende seu horário online.">
+<meta property="og:title" content="Vick's Centro de Beleza e Estética">
+<meta property="og:description" content="Sua beleza merece cuidado exclusivo. Agende seu horário online.">
+<meta property="og:image" content="assets/mechas-1.webp">
+<meta name="theme-color" content="#2E0D14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%234A1622%22/%3E%3Ctext x=%2232%22 y=%2245%22 text-anchor=%22middle%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2238%22 fill=%22%23E6C987%22%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF7F1}
+a{color:inherit}a:hover{color:#D7B46A}
+.cta{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,#E6C987,#C9A45C 55%,#A9843F);color:#2E0D14;text-decoration:none;font:500 13px 'Jost',sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:18px 32px;border-radius:2px;min-height:52px;box-sizing:border-box;transition:transform .4s,box-shadow .4s;box-shadow:0 14px 34px -16px rgba(201,164,92,.8)}
+.cta:hover{color:#2E0D14;transform:translateY(-2px);box-shadow:0 20px 40px -14px rgba(201,164,92,.95)}
+.ghost{display:inline-flex;align-items:center;gap:10px;color:#F3E6CF;text-decoration:none;font:500 13px 'Jost',sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:17px 28px;border:1px solid rgba(215,180,106,.6);border-radius:2px;min-height:52px;box-sizing:border-box}
+.ghost:hover{border-color:#D7B46A;color:#D7B46A}
+.tab{display:flex;align-items:baseline;gap:18px;width:100%;text-align:left;padding:18px 0;border:0;border-bottom:1px solid rgba(215,180,106,.22);background:none;cursor:pointer;font:400 30px 'Cormorant Garamond',serif;color:rgba(243,230,207,.6);transition:color .3s,padding .4s}
+.tab small{font:400 12px 'Jost',sans-serif;letter-spacing:.2em;color:rgba(215,180,106,.7)}
+.tab:hover{color:#F3E6CF}
+.tab.on{color:#F3E6CF;padding-left:14px}
+.tab.on small{color:#D7B46A}
+.pill{font:400 14px 'Jost',sans-serif;letter-spacing:.04em;padding:11px 20px;border-radius:2px;border:1px solid #E3D3BE;background:transparent;color:#4A1622;cursor:pointer;min-height:44px}
+.pill.on{background:#4A1622;border-color:#4A1622;color:#E6C987}
+.svc{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;text-align:left;padding:18px 20px;border-radius:2px;border:1px solid #EADFD0;background:#FFFFFF;cursor:pointer;font:400 17px 'Jost',sans-serif;color:#2E0D14;min-height:58px}
+.svc.on{border-color:#C9A45C;box-shadow:inset 0 0 0 1px #C9A45C;background:#FBF4E6}
+.dot{width:12px;height:12px;border-radius:50%;border:1px solid #D7B46A;background:transparent;padding:0;cursor:pointer}
+.dot.on{background:#D7B46A}
+.fila{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.fila-trilho{display:flex;gap:18px;width:max-content;animation:fila 60s linear infinite}
+.fila-trilho img{width:230px;height:310px;object-fit:cover;flex:none}
+@keyframes fila{to{transform:translateX(calc(-50% - 9px))}}
+button.cta{border:0;cursor:pointer}.cta:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+.back{font:400 13px 'Jost',sans-serif;letter-spacing:.16em;text-transform:uppercase;background:none;border:0;color:#4A1622;cursor:pointer;min-height:44px;padding:0 4px}
+.st{display:flex;gap:14px;align-items:center;color:#6C5650}.st i{width:30px;height:30px;border-radius:50%;border:1px solid #D9C7B0;display:grid;place-items:center;font-size:13px;font-style:normal}.st.now{color:#2E0D14;font-weight:500}.st.now i{background:#C9A45C;border-color:#C9A45C}.st.ok i{background:#4A1622;border-color:#4A1622;color:#E6C987}
+.pro{display:flex;align-items:center;gap:14px;text-align:left;padding:14px 16px;border:1px solid #EADFD0;background:#fff;cursor:pointer;min-height:72px;font-family:'Jost',sans-serif}.pro.on{border-color:#C9A45C;box-shadow:inset 0 0 0 1px #C9A45C;background:#FBF4E6}
+.av{width:44px;height:44px;border-radius:50%;background:#4A1622;color:#E6C987;display:grid;place-items:center;font:400 20px 'Cormorant Garamond',serif;flex:none}
+.day{display:flex;flex-direction:column;align-items:center;gap:2px;width:72px;padding:10px 0;border:1px solid #EADFD0;background:#fff;cursor:pointer;font-family:'Jost',sans-serif;color:#2E0D14}.day small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#6C5650}.day b{font:500 24px 'Cormorant Garamond',serif}.day.on{background:#4A1622;border-color:#4A1622;color:#F3E6CF}.day.on small{color:#E6C987}
+.slot{min-height:44px;border:1px solid #EADFD0;background:#fff;cursor:pointer;font:400 15px 'Jost',sans-serif;color:#2E0D14}.slot.on{background:#C9A45C;border-color:#C9A45C}.slot:disabled{opacity:.4;text-decoration:line-through;cursor:not-allowed}
+.lbl{font:400 12px 'Jost',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6C5650}.inp{font:400 16px 'Jost',sans-serif;letter-spacing:0;text-transform:none;color:#2E0D14;height:50px;padding:0 14px;border:1px solid #E3D3BE;background:#FBF7F1}
+@media (max-width:900px){
+.sec{padding:64px 20px!important}#topo.sec{padding:0!important}.hd{padding:10px 16px!important}.hnav{display:none!important}.hcta{padding:12px 16px!important;font-size:11px!important;letter-spacing:.1em!important;min-height:44px!important}
+.g12{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}.col{grid-column:auto!important}.foot-g{padding:64px 20px 40px!important}
+.hero-g{padding:64px 28px 72px!important}.frame{left:12px!important;right:12px!important;top:12px!important;bottom:12px!important}.h1{font-size:46px!important;line-height:1.02!important}.h2{font-size:40px!important}
+.btns{flex-direction:column;align-items:stretch!important}.btns a,.col>.cta,.card>.cta{justify-content:center;text-align:center;align-self:stretch!important}.cta,.ghost{white-space:normal}
+.hero-art{height:420px!important;margin-right:14px}.hero-card{left:-6px!important;bottom:-18px!important;width:170px!important}
+.card{padding:28px 18px!important;min-height:0!important}.bar{left:18px!important;right:18px!important}.g2{grid-template-columns:minmax(0,1fr)!important}.g6{grid-template-columns:repeat(4,minmax(0,1fr))!important}.g4{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.photos{height:auto!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}.photos img{grid-column:auto!important;height:300px!important}.tab{font-size:25px}
+.noiva-art{height:460px!important}.quote{font-size:26px!important;min-height:0!important}.map{height:260px!important}.fila-trilho img{width:170px;height:230px}
+.g12>*{grid-column:auto!important}.hd{flex-wrap:nowrap!important;gap:12px!important}.hd img{height:36px!important}.hcta{white-space:nowrap!important;padding:12px 14px!important;letter-spacing:.06em!important}
+.noiva-art{height:auto!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.noiva-art>div{display:none!important}.noiva-art>img{position:static!important;width:100%!important;height:300px!important;border:0!important;transform:none!important}
+.hero-g p:first-child{letter-spacing:.2em!important;font-size:11px!important}.hero-art{height:380px!important;max-width:320px;margin:10px auto 0!important;width:calc(100% - 28px)}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}.fila-trilho{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>
+</head>
+<body>
+<template id="tpl">
+<div style="font-family:'Jost',sans-serif;font-weight:300;color:#2E0D14;background:#FBF7F1">
+
+<header style="position:sticky;top:0;z-index:5;background:rgba(46,13,20,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(215,180,106,.25)">
+<div class="hd" style="max-width:1280px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<a href="#topo" aria-label="Vick's, início"><img src="assets/logo-light.png" alt="Vick's Centro de Beleza e Estética" style="height:44px;width:auto;display:block"></a>
+<nav class="hnav" style="display:flex;gap:36px;font:400 13px 'Jost',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#F3E6CF;flex-wrap:wrap">
+<a href="#servicos" style="text-decoration:none">Nossos serviços</a>
+<a href="#avaliacoes" style="text-decoration:none">Avaliações</a>
+<a href="#contato" style="text-decoration:none">Contato</a>
+</nav>
+<a class="cta hcta" href="#agenda" style="padding:15px 26px">Agende seu horário</a>
+</div>
+</header>
+
+<section class="sec" id="topo" style="position:relative;overflow:hidden;background:#2E0D14;color:#F3E6CF">
+<img src="assets/espaco-salao.webp" alt="" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(3px) saturate(.8);transform:scale(1.06)">
+<div style="position:absolute;inset:0;background:linear-gradient(100deg,rgba(46,13,20,.97) 0%,rgba(74,22,34,.86) 45%,rgba(74,22,34,.55) 100%)"></div>
+<div class="frame" style="position:absolute;left:40px;right:40px;top:28px;bottom:28px;border:1px solid rgba(215,180,106,.22);pointer-events:none"></div>
+<div class="g12 hero-g" style="position:relative;max-width:1280px;margin:0 auto;padding:110px 72px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
+<div class="col" style="grid-column:span 7;display:flex;flex-direction:column;gap:28px">
+<p style="margin:0;display:flex;align-items:center;gap:16px;font:400 12px 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#D7B46A"><span style="width:40px;height:1px;background:#D7B46A"></span>Centro de Beleza e Estética</p>
+<h1 class="h1" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:88px;line-height:.98;letter-spacing:-.01em">Sua beleza merece <em style="color:#E6C987">cuidado exclusivo.</em></h1>
+<p style="margin:0;font-size:19px;line-height:1.65;color:#E7D6CB;max-width:470px">Um espaço exclusivo no centro de Espírito Santo do Pinhal. Escolha o serviço, a profissional e o horário em poucos passos.</p>
+<div class="btns" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+<a class="cta" href="#agenda">Agende seu horário</a>
+<a class="ghost" href="#servicos">Nossos serviços</a>
+</div>
+</div>
+<div class="col hero-art" style="grid-column:9 / span 4;position:relative;height:560px">
+<div style="position:absolute;inset:-14px -14px 14px 14px;border:1px solid rgba(215,180,106,.55);border-radius:240px 240px 0 0"></div>
+<img src="assets/mechas-1.webp" alt="Cliente com mechas loiras iluminadas" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:240px 240px 0 0">
+</div>
+</div>
+</section>
+
+<section class="sec" id="agenda" style="background:#FBF7F1;padding:96px 40px">
+<div class="g12" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:start">
+<div class="col" style="grid-column:span 4;display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font:400 12px 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#8C6A2C">Agenda online</p>
+<h2 class="h2" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:54px;line-height:1;color:#4A1622">Agende seu <em style="color:#8C6A2C">horário</em></h2>
+<ol style="margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:15px">
+<sc-for list="{{steps}}" as="st" hint-placeholder-count="4"><li class="{{st.cls}}"><i>{{st.n}}</i>{{st.label}}</li></sc-for>
+</ol>
+<p style="margin:18px 0 0;font-size:13px;line-height:1.6;color:#6C5650;border-top:1px solid #EADFD0;padding-top:16px">Protótipo de demonstração: as reservas são simuladas e nenhuma mensagem é enviada ao salão.</p>
+</div>
+<div class="col card" style="grid-column:span 8;background:#FFFFFF;border:1px solid #EADFD0;padding:40px;display:flex;flex-direction:column;gap:22px;box-shadow:0 40px 80px -50px rgba(74,22,34,.45);position:relative;min-height:470px;box-sizing:border-box">
+<span class="bar" style="position:absolute;top:0;left:40px;right:40px;height:2px;background:linear-gradient(90deg,#E6C987,#C9A45C,#A9843F)"></span>
+
+<sc-if value="{{s1}}" hint-placeholder-val="{{ true }}">
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:32px;color:#4A1622">Qual serviço você quer agendar?</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="6"><button class="{{c.pillCls}}" onClick="{{c.pick}}">{{c.label}}</button></sc-for>
+</div>
+<div class="g2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<sc-for list="{{list}}" as="s" hint-placeholder-count="4"><button class="{{s.cls}}" onClick="{{s.pick}}"><span>{{s.name}}</span><span style="font-size:14px;color:#6C5650">{{s.dur}}</span></button></sc-for>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #F1E8DC;padding-top:22px">
+<p style="margin:0;font-size:15px;color:#4A1622">{{summary}}</p>
+<button class="cta" onClick="{{go2}}">Escolher profissional</button>
+</div>
+</sc-if>
+
+<sc-if value="{{s2}}" hint-placeholder-val="{{ false }}">
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:32px;color:#4A1622">Com quem você prefere?</p>
+<p style="margin:-10px 0 0;font-size:15px;color:#6C5650">{{svcLine}}</p>
+<div class="g2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<sc-for list="{{pros}}" as="p" hint-placeholder-count="3"><button class="{{p.cls}}" onClick="{{p.pick}}"><span class="av">{{p.ini}}</span><span><b style="display:block;font-weight:500;font-size:17px;color:#2E0D14">{{p.name}}</b><span style="font-size:14px;color:#6C5650">{{p.role}}</span></span></button></sc-for>
+</div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #F1E8DC;padding-top:22px">
+<button class="back" onClick="{{go1}}">Voltar</button>
+<button class="cta" onClick="{{go3}}" disabled="{{noPro}}">Escolher data e horário</button>
+</div>
+</sc-if>
+
+<sc-if value="{{s3}}" hint-placeholder-val="{{ false }}">
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:32px;color:#4A1622">Escolha o dia e o horário</p>
+<p style="margin:-10px 0 0;font-size:15px;color:#6C5650">{{svcLine}} · {{proName}}</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap">
+<sc-for list="{{days}}" as="d" hint-placeholder-count="7"><button class="{{d.cls}}" onClick="{{d.pick}}"><small>{{d.wd}}</small><b>{{d.n}}</b><small>{{d.m}}</small></button></sc-for>
+</div>
+<div class="g6" style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px">
+<sc-for list="{{slots}}" as="t" hint-placeholder-count="12"><button class="{{t.cls}}" onClick="{{t.pick}}" disabled="{{t.busy}}">{{t.time}}</button></sc-for>
+</div>
+<p style="margin:0;font-size:13px;color:#6C5650">Horários riscados já estão reservados.</p>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #F1E8DC;padding-top:22px">
+<button class="back" onClick="{{go2}}">Voltar</button>
+<button class="cta" onClick="{{go4}}" disabled="{{noTime}}">Revisar reserva</button>
+</div>
+</sc-if>
+
+<sc-if value="{{s4}}" hint-placeholder-val="{{ false }}">
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:32px;color:#4A1622">Revise sua reserva</p>
+<dl class="g4" style="margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;background:#FBF4E6;border:1px solid #EADBC0;padding:20px">
+<div><dt class="lbl">Serviço</dt><dd style="margin:4px 0 0;font-size:16px">{{svcName}}</dd></div>
+<div><dt class="lbl">Profissional</dt><dd style="margin:4px 0 0;font-size:16px">{{proName}}</dd></div>
+<div><dt class="lbl">Data</dt><dd style="margin:4px 0 0;font-size:16px">{{dateLabel}}</dd></div>
+<div><dt class="lbl">Horário</dt><dd style="margin:4px 0 0;font-size:16px">{{time}}</dd></div>
+</dl>
+<div class="g2" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
+<label class="lbl" style="display:flex;flex-direction:column;gap:6px">Nome<input class="inp" value="{{name}}" onChange="{{onName}}" placeholder="Seu nome"></label>
+<label class="lbl" style="display:flex;flex-direction:column;gap:6px">WhatsApp<input class="inp" value="{{phone}}" onChange="{{onPhone}}" placeholder="(19) 90000-0000"></label>
+</div>
+<button class="back" onClick="{{fill}}" style="align-self:flex-start;color:#8C6A2C;text-decoration:underline;text-underline-offset:4px">Preencher dados de exemplo</button>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #F1E8DC;padding-top:22px">
+<button class="back" onClick="{{go3}}">Voltar</button>
+<button class="cta" onClick="{{confirm}}" disabled="{{noData}}">Confirmar agendamento</button>
+</div>
+</sc-if>
+
+<sc-if value="{{s5}}" hint-placeholder-val="{{ false }}">
+<p style="margin:0;font:400 12px 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#8C6A2C">Código {{code}}</p>
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:40px;line-height:1.05;color:#4A1622">Agendamento de demonstração <em style="color:#8C6A2C">registrado</em></p>
+<dl class="g4" style="margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;background:#4A1622;color:#F3E6CF;padding:24px">
+<div><dt class="lbl" style="color:#D7B46A">Serviço</dt><dd style="margin:4px 0 0;font-size:16px">{{svcName}}</dd></div>
+<div><dt class="lbl" style="color:#D7B46A">Profissional</dt><dd style="margin:4px 0 0;font-size:16px">{{proName}}</dd></div>
+<div><dt class="lbl" style="color:#D7B46A">Data</dt><dd style="margin:4px 0 0;font-size:16px">{{dateLabel}}</dd></div>
+<div><dt class="lbl" style="color:#D7B46A">Horário</dt><dd style="margin:4px 0 0;font-size:16px">{{time}}</dd></div>
+</dl>
+<p style="margin:0;font-size:15px;line-height:1.6;color:#5A4540">Na versão final, este horário aparece como ocupado no painel da recepção. Nenhuma mensagem foi enviada ao salão.</p>
+<button class="cta" onClick="{{restart}}" style="align-self:flex-start">Fazer outro agendamento</button>
+</sc-if>
+</div>
+</div>
+</section>
+
+<section class="sec" id="servicos" style="background:#4A1622;color:#F3E6CF;padding:110px 40px 90px">
+<div class="g12" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:40px">
+<div class="col" style="grid-column:span 5;display:flex;flex-direction:column;gap:22px">
+<p style="margin:0;font:400 12px 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#D7B46A">Nossos serviços</p>
+<h2 class="h2" style="margin:0 0 18px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:58px;line-height:1">Cada detalhe, <em style="color:#E6C987">feito à mão.</em></h2>
+<div style="border-top:1px solid rgba(215,180,106,.22)">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="6"><button class="{{c.tabCls}}" onClick="{{c.pick}}"><small>{{c.num}}</small>{{c.label}}</button></sc-for>
+</div>
+</div>
+<div class="col" style="grid-column:7 / span 6;display:flex;flex-direction:column;gap:24px">
+<div class="photos" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;height:470px">
+<img src="{{cur.img1}}" alt="{{cur.alt1}}" style="grid-column:span 3;width:100%;height:470px;object-fit:cover;object-position:top">
+<img src="{{cur.img2}}" alt="{{cur.alt2}}" style="grid-column:span 2;width:100%;height:470px;object-fit:cover;object-position:top">
+</div>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#E7D6CB;max-width:520px">{{cur.text}}</p>
+<a class="cta" href="#agenda" style="align-self:flex-start">Agendar {{cur.short}}</a>
+</div>
+</div>
+<div style="max-width:1200px;margin:90px auto 22px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap">
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:34px">Trabalhos recentes</p>
+</div>
+<div class="fila">
+<div class="fila-trilho">
+<img src="assets/penteado-1.webp" alt="Coque com cachos soltos">
+<img src="assets/mechas-3.webp" alt="Mechas loiras em cabelo médio">
+<img src="assets/penteado-2.webp" alt="Coque baixo polido">
+<img src="assets/make-1.webp" alt="Maquiagem com olhos esfumados">
+<img src="assets/penteado-3.webp" alt="Coque alto com fios soltos">
+<img src="assets/cortes-1.webp" alt="Corte chanel com mechas">
+<img src="assets/penteado-4.webp" alt="Rabo alto com ondas">
+<img src="assets/unhas-1.webp" alt="Unhas nude com francesinha">
+<img src="assets/penteado-6.webp" alt="Coque alto com tranças">
+<img src="assets/penteado-1.webp" alt="" aria-hidden="true">
+<img src="assets/mechas-3.webp" alt="" aria-hidden="true">
+<img src="assets/penteado-2.webp" alt="" aria-hidden="true">
+<img src="assets/make-1.webp" alt="" aria-hidden="true">
+<img src="assets/penteado-3.webp" alt="" aria-hidden="true">
+<img src="assets/cortes-1.webp" alt="" aria-hidden="true">
+<img src="assets/penteado-4.webp" alt="" aria-hidden="true">
+<img src="assets/unhas-1.webp" alt="" aria-hidden="true">
+<img src="assets/penteado-6.webp" alt="" aria-hidden="true">
+</div>
+</div>
+</section>
+
+<section class="sec" id="noivas" style="background:#FBF7F1;padding:110px 40px">
+<div class="g12" style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px;align-items:center">
+<div class="col" style="grid-column:span 5;display:flex;flex-direction:column;gap:22px">
+<p style="margin:0;font:400 12px 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#8C6A2C">Dia da noiva</p>
+<h2 class="h2" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:58px;line-height:1;color:#4A1622">O seu dia, <em style="color:#8C6A2C">com calma e sem correria.</em></h2>
+<p style="margin:0;font-size:18px;line-height:1.65;color:#5A4540">Cabelo e maquiagem da noiva, com teste antes do evento. Conte a data e a equipe confirma a disponibilidade.</p>
+<a class="cta" href="#agenda" style="align-self:flex-start">Agende seu horário</a>
+</div>
+<div class="col noiva-art" style="grid-column:7 / span 6;position:relative;height:600px">
+<div style="position:absolute;right:0;top:0;width:62%;height:560px;border:1px solid #C9A45C;transform:translate(14px,14px)"></div>
+<img src="assets/noiva-1.webp" alt="Noiva com tiara e cabelo ruivo solto" style="position:absolute;right:0;top:0;width:62%;height:560px;object-fit:cover">
+<img src="assets/noiva-2.webp" alt="Noiva com tiara e cabelo ondulado" style="position:absolute;left:0;bottom:0;width:42%;height:360px;object-fit:cover;border:8px solid #FBF7F1">
+</div>
+</div>
+</section>
+
+<section class="sec" id="avaliacoes" ref="{{setSec}}" style="background:#2E0D14;color:#F3E6CF;padding:110px 40px">
+<div style="max-width:1000px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:30px">
+<p style="margin:0;font:400 12px 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#D7B46A">Quem já passou por aqui</p>
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-size:30px" aria-label="Nota 4,7 de 5 no Google, com 123 avaliações"><span style="display:inline-block;min-width:96px;font-size:64px;color:#E6C987" aria-hidden="true">{{ratingTxt}}</span> <span aria-hidden="true">no Google</span></p>
+<p style="margin:0;display:flex;flex-direction:column;align-items:center;gap:8px"><span style="position:relative;display:inline-block;font-size:26px;letter-spacing:6px;line-height:1" aria-hidden="true"><span style="color:rgba(215,180,106,.35)">★★★★★</span><span style="position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:#E6C987;width:{{starW}}">★★★★★</span></span><span style="font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#D9C2B4"><b style="display:inline-block;min-width:34px;font-weight:500;color:#E6C987" aria-hidden="true">{{countTxt}}</b> avaliações no Google</span></p>
+<blockquote class="quote" style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:38px;line-height:1.3;min-height:150px">“{{rev.text}}”</blockquote>
+<p style="margin:0;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#D9C2B4"><span style="color:#E6C987">{{rev.name}}</span> · avaliação no Google</p>
+<div style="display:flex;gap:4px;align-items:center">
+<sc-for list="{{dots}}" as="d" hint-placeholder-count="3"><button onClick="{{d.pick}}" aria-label="{{d.label}}" style="width:44px;height:44px;display:grid;place-items:center;background:none;border:0;cursor:pointer;padding:0"><span class="{{d.cls}}"></span></button></sc-for>
+</div>
+<a class="ghost" href="https://share.google/mbmIIbzjHIcKNx3KU">Ver avaliações no Google</a>
+</div>
+</section>
+
+<footer id="contato" style="background:#FBF7F1">
+<div class="g12 foot-g" style="max-width:1200px;margin:0 auto;padding:100px 40px 48px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:32px">
+<div class="col" style="grid-column:span 5;display:flex;flex-direction:column;gap:18px">
+<p style="margin:0;font:400 12px 'Jost',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#8C6A2C">Contato</p>
+<img src="assets/logo-dark.png" alt="Vick's" style="height:62px;width:auto;align-self:flex-start">
+<p style="margin:0;font-size:17px;line-height:1.75;color:#5A4540">Rua Barão de Mota Paes, 198 · Centro<br>Espírito Santo do Pinhal · SP · 13990-000</p>
+<div style="border-top:1px solid #EADFD0;border-bottom:1px solid #EADFD0;padding:16px 0;display:flex;flex-direction:column;gap:8px;max-width:380px">
+<p style="margin:0 0 4px;font:400 12px 'Jost',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#8C6A2C">Horário de atendimento</p>
+<p style="margin:0;display:flex;justify-content:space-between;font-size:16px;color:#2E0D14"><span>Terça a sábado</span><span style="font-weight:500">08:00 – 19:00</span></p>
+<p style="margin:0;display:flex;justify-content:space-between;font-size:16px;color:#6C5650"><span>Domingo e segunda</span><span>Fechado</span></p>
+</div>
+<p style="margin:0;font-size:17px;line-height:1.75;color:#2E0D14"><a href="tel:+551936512662" style="color:#4A1622">(19) 3651-2662</a> · <a href="https://www.instagram.com/vickscentrodebeleza/" style="color:#4A1622">@vickscentrodebeleza</a></p>
+<a class="cta" href="https://share.google/LIzNVr4q3QTZAlew3" style="align-self:flex-start">Como chegar</a>
+</div>
+<div class="col map" style="grid-column:7 / span 6;position:relative;height:340px;overflow:hidden;border:1px solid #E3D3BE"><iframe title="Mapa: Vick's Centro de Beleza e Estética" src="https://www.google.com/maps?q=Rua+Bar%C3%A3o+de+Mota+Paes,+198,+Esp%C3%ADrito+Santo+do+Pinhal+-+SP&amp;output=embed" style="border:0;width:100%;height:100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<p style="grid-column:span 12;margin:30px 0 0;padding-top:22px;border-top:1px solid #EADFD0;font-size:13px;color:#6C5650">Protótipo Revít Studio · reservas simuladas</p>
+</div>
+</footer>
+
+</div>
+</template>
+<div id="app"></div>
+<script>
+const NAMES={"a8949ba61d4d8b287458f17fe199fad4": "logo-dark.png", "7228e93fd950670967ed09cd0df38719": "logo-light.png", "66cf8a4510cd7f930b194d09fd5490b0": "espaco-salao.webp", "37226bcf407075c7472aa7a34138c6a2": "espaco-unhas.webp", "875be2f954959b0cbb7e6255d456bc58": "mechas-1.webp", "41febcc1be8d5528eddc2769198e8b6e": "mechas-2.webp", "7ff3359db5644815fdd4cd34663c1471": "mechas-3.webp", "2ef3379713674013cd1df8d222cbc0e6": "cortes-1.webp", "25627bf600afa0f04eaf2ca197bd5241": "cortes-2.webp", "f94a5273482ab8b2fbf6a58138b0af80": "penteado-1.webp", "67270f5b6a992a3da8fed3c2cbe4b3aa": "penteado-2.webp", "be918b11fccf5ecbd30a1737fed803b6": "penteado-3.webp", "bcceae709d2ccf9d5fb7d32528f5442b": "penteado-4.webp", "2fa3ba72f0657f2cff01bbec7cdafbe1": "penteado-6.webp", "b3f9f4d1e8c1836676fa04e8d841ef81": "make-1.webp", "6e78b5da5beda8cfaab4c3f567ceab94": "make-3.webp", "1414b27e9537a8d2f95b7598be293c98": "noiva-1.webp", "74b6253e877e4e8e99bb01105d4b15fd": "noiva-2.webp", "c51c0b28547f7350973f9a1907b31b1f": "unhas-1.webp", "d470c43e517af5af0b43db8c38839d88": "unhas-3.webp"};
+/* Mini motor de componentes: lê o modelo (template) com {{campos}}, <sc-for> e <sc-if>,
+   desenha a página e, a cada mudança de estado, atualiza só o que mudou. */
+class DCLogic {
+  constructor(props) { this.props = props || {}; this.state = {}; }
+  setState(patch) {
+    Object.assign(this.state, typeof patch === 'function' ? patch(this.state) : patch);
+    if (this.__render) this.__render();
+  }
+  forceUpdate() { if (this.__render) this.__render(); }
+}
+function lookup(path, scope) {
+  path = path.trim();
+  if (path === 'true') return true;
+  if (path === 'false') return false;
+  if (/^-?\d+(\.\d+)?$/.test(path)) return Number(path);
+  return path.split('.').reduce((o, k) => (o == null ? undefined : o[k]), scope);
+}
+const WHOLE = /^\{\{([^{}]+)\}\}$/;
+function interp(str, scope) {
+  return str.replace(/\{\{([^{}]+)\}\}/g, (_, p) => { const v = lookup(p, scope); return v == null ? '' : String(v); });
+}
+function renderNodes(nodes, scope, out) {
+  for (const n of nodes) {
+    if (n.nodeType === 3) { out.push(document.createTextNode(interp(n.nodeValue, scope))); continue; }
+    if (n.nodeType !== 1) continue;
+    const tag = n.tagName.toLowerCase();
+    if (tag === 'sc-if') {
+      if (lookup(n.getAttribute('value').replace(/[{}]/g, ''), scope)) renderNodes(n.childNodes, scope, out);
+      continue;
+    }
+    if (tag === 'sc-for') {
+      const list = lookup(n.getAttribute('list').replace(/[{}]/g, ''), scope) || [];
+      const as = n.getAttribute('as') || 'item';
+      list.forEach((item, i) => renderNodes(n.childNodes, Object.assign({}, scope, { [as]: item, $index: i }), out));
+      continue;
+    }
+    const el = n.namespaceURI === 'http://www.w3.org/1999/xhtml' ? document.createElement(n.localName) : document.createElementNS(n.namespaceURI, n.localName);
+    el.__h = {};
+    for (const a of Array.from(n.attributes)) {
+      const name = a.name, m = a.value.match(WHOLE);
+      if (name.startsWith('hint-')) continue;
+      if (name.startsWith('on')) {
+        const fn = m && lookup(m[1], scope);
+        let ev = name.slice(2);
+        if (ev === 'change' && /^(input|textarea)$/.test(tag)) ev = 'input';
+        if (typeof fn === 'function') el.__h[ev] = fn;
+        continue;
+      }
+      if (name === 'ref') { const fn = m && lookup(m[1], scope); if (typeof fn === 'function') el.__ref = fn; continue; }
+      if (name === 'disabled') { const v = m ? lookup(m[1], scope) : true; if (v) el.setAttribute('disabled', ''); continue; }
+      if (name === 'value' && tag === 'input') { el.__value = m ? (lookup(m[1], scope) ?? '') : a.value; el.setAttribute('value', el.__value); continue; }
+      el.setAttribute(name, interp(a.value, scope));
+    }
+    const kids = [];
+    renderNodes(n.childNodes, scope, kids);
+    kids.forEach((k) => el.appendChild(k));
+    out.push(el);
+  }
+  return out;
+}
+function bind(el) {
+  if (el.nodeType !== 1) return;
+  for (const ev of Object.keys(el.__h || {})) {
+    if (!el.__bound) el.__bound = {};
+    if (!el.__bound[ev]) { el.addEventListener(ev, (e) => el.__h[ev] && el.__h[ev](e)); el.__bound[ev] = true; }
+  }
+  if (el.__value !== undefined && el.value !== el.__value) el.value = el.__value;
+  if (el.__ref) el.__ref(el);
+  for (const c of el.childNodes) bind(c);
+}
+function morph(old, nw) {
+  if (old.nodeType !== nw.nodeType || old.nodeName !== nw.nodeName) { old.replaceWith(nw); bind(nw); return; }
+  if (old.nodeType === 3) { if (old.nodeValue !== nw.nodeValue) old.nodeValue = nw.nodeValue; return; }
+  if (old.nodeType !== 1) return;
+  for (const a of Array.from(old.attributes)) if (!nw.hasAttribute(a.name)) old.removeAttribute(a.name);
+  for (const a of Array.from(nw.attributes)) if (old.getAttribute(a.name) !== a.value) old.setAttribute(a.name, a.value);
+  if (old.tagName === 'BUTTON' || old.tagName === 'INPUT') old.disabled = nw.hasAttribute('disabled');
+  old.__h = nw.__h; old.__ref = nw.__ref; old.__value = nw.__value;
+  morphChildren(old, Array.from(nw.childNodes));
+}
+function morphChildren(parent, next) {
+  const cur = Array.from(parent.childNodes);
+  next.forEach((n, i) => { if (cur[i]) morph(cur[i], n); else { parent.appendChild(n); bind(n); } });
+  for (let i = next.length; i < cur.length; i++) cur[i].remove();
+  for (const c of parent.childNodes) if (c.nodeType === 1) { bindShallow(c); }
+}
+function bindShallow(el) {
+  for (const ev of Object.keys(el.__h || {})) {
+    if (!el.__bound) el.__bound = {};
+    if (!el.__bound[ev]) { el.addEventListener(ev, (e) => el.__h[ev] && el.__h[ev](e)); el.__bound[ev] = true; }
+  }
+  if (el.__value !== undefined && el.value !== el.__value) el.value = el.__value;
+  if (el.__ref) el.__ref(el);
+}
+function mount(Klass, tpl, root) {
+  const c = new Klass({});
+  let queued = false;
+  const draw = () => { queued = false; morphChildren(root, renderNodes(tpl.content.childNodes, c.renderVals(), [])); };
+  c.__render = () => { if (!queued) { queued = true; requestAnimationFrame(draw); } };
+  root.append(...renderNodes(tpl.content.childNodes, c.renderVals(), []));
+  bind(root);
+  if (c.componentDidMount) c.componentDidMount();
+  return c;
+}
+
+
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { cat: 'Mechas', svc: 'Mechas e iluminados', rev: 0, step: 1, pro: null, day: 0, time: null, name: '', phone: '', code: '', rp: 0 }; }
+  componentDidMount() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce || !('IntersectionObserver' in window) || !this.sec) { this.setState({ rp: 1 }); return; }
+    this.io = new IntersectionObserver((es) => {
+      if (!es[0].isIntersecting) return;
+      this.io.disconnect();
+      const t0 = performance.now(), dur = 2200;
+      const tick = (t) => { const k = Math.min(1, (t - t0) / dur); this.setState({ rp: 1 - Math.pow(1 - k, 3) }); if (k < 1) this.raf = requestAnimationFrame(tick); };
+      this.raf = requestAnimationFrame(tick);
+    }, { threshold: 0.35 });
+    this.io.observe(this.sec);
+  }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); if (this.raf) cancelAnimationFrame(this.raf); }
+  renderVals() {
+    const S = this.state;
+    const B = (id) => 'assets/' + NAMES[id];
+    const data = {
+      'Mechas': { short: 'mechas', text: 'Iluminados, morenas iluminadas e tonalização, pensados para o seu tom de pele e para crescer bonito.', img1: B('7ff3359db5644815fdd4cd34663c1471'), alt1: 'Mechas loiras em cabelo médio ondulado', img2: B('41febcc1be8d5528eddc2769198e8b6e'), alt2: 'Mechas em cabelo curto ondulado', svcs: [['Mechas e iluminados', '3h'], ['Tonalização', '1h30']] },
+      'Cortes': { short: 'corte', text: 'Chanel, long bob e repicados, finalizados para funcionar no seu dia a dia.', img1: B('2ef3379713674013cd1df8d222cbc0e6'), alt1: 'Corte chanel com mechas', img2: B('25627bf600afa0f04eaf2ca197bd5241'), alt2: 'Corte curto com ondas', svcs: [['Corte feminino', '1h'], ['Escova', '45 min']] },
+      'Penteados': { short: 'penteado', text: 'Coques, rabos e semipresos para festas, formaturas e eventos.', img1: B('f94a5273482ab8b2fbf6a58138b0af80'), alt1: 'Coque com cachos soltos', img2: B('be918b11fccf5ecbd30a1737fed803b6'), alt2: 'Coque alto com fios soltos', svcs: [['Penteado para evento', '1h30'], ['Semipreso', '1h']] },
+      'Maquiagem': { short: 'maquiagem', text: 'Maquiagem social e para festas, com pele leve e que dura a noite toda.', img1: B('6e78b5da5beda8cfaab4c3f567ceab94'), alt1: 'Maquiagem para festa com vestido vermelho', img2: B('b3f9f4d1e8c1836676fa04e8d841ef81'), alt2: 'Maquiagem com olhos esfumados', svcs: [['Maquiagem social', '1h'], ['Maquiagem para festa', '1h15']] },
+      'Noivas': { short: 'dia da noiva', text: 'Cabelo e maquiagem da noiva, com teste antes do grande dia.', img1: B('1414b27e9537a8d2f95b7598be293c98'), alt1: 'Noiva com tiara e cabelo ruivo', img2: B('74b6253e877e4e8e99bb01105d4b15fd'), alt2: 'Noiva com tiara e cabelo ondulado', svcs: [['Dia da noiva', 'sob consulta'], ['Teste de noiva', '2h']] },
+      'Unhas': { short: 'unhas', text: 'Manicure, pedicure e alongamento em gel, num espaço só para isso.', img1: B('37226bcf407075c7472aa7a34138c6a2'), alt1: 'Espaço de manicure com parede de esmaltes', img2: B('d470c43e517af5af0b43db8c38839d88'), alt2: 'Unhas vermelhas com detalhe dourado', svcs: [['Manicure', '45 min'], ['Pedicure', '45 min'], ['Alongamento em gel', '2h']] }
+    };
+    const team = [
+      { id: 'ana', name: 'Ana Paula', role: 'Mechas e cortes', cats: ['Mechas', 'Cortes'] },
+      { id: 'bruna', name: 'Bruna', role: 'Cortes, escovas e penteados', cats: ['Cortes', 'Penteados'] },
+      { id: 'carla', name: 'Carla', role: 'Maquiagem, penteados e noivas', cats: ['Maquiagem', 'Penteados', 'Noivas'] },
+      { id: 'daniela', name: 'Daniela', role: 'Manicure e alongamento', cats: ['Unhas'] },
+      { id: 'juliana', name: 'Juliana', role: 'Mechas e noivas', cats: ['Mechas', 'Noivas'] }
+    ];
+    const names = Object.keys(data);
+    const curData = data[S.cat];
+    const pick = (c) => () => this.setState({ cat: c, svc: data[c].svcs[0][0], pro: null, time: null, step: 1 });
+    const cats = names.map((c, i) => ({ label: c, num: '0' + (i + 1), pillCls: c === S.cat ? 'pill on' : 'pill', tabCls: c === S.cat ? 'tab on' : 'tab', pick: pick(c) }));
+    const cur = { ...curData, label: S.cat, num: '0' + (names.indexOf(S.cat) + 1) };
+    const list = curData.svcs.map(([name, dur]) => ({ name, dur, cls: name === S.svc ? 'svc on' : 'svc', pick: () => this.setState({ svc: name }) }));
+    const sel = curData.svcs.find((s) => s[0] === S.svc) || curData.svcs[0];
+    const eligible = team.filter((t) => t.cats.includes(S.cat));
+    const pros = [{ id: 'any', name: 'Qualquer profissional', role: 'Primeiro horário livre', ini: '✦' }].concat(eligible.map((t) => ({ ...t, ini: t.name[0] })))
+      .map((p) => ({ ...p, cls: S.pro === p.id ? 'pro on' : 'pro', pick: () => this.setState({ pro: p.id, time: null }) }));
+    const wd = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+    const mo = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+    const today = new Date(); today.setHours(12, 0, 0, 0);
+    const dayList = [];
+    for (let i = 0; dayList.length < 7 && i < 14; i++) { const d = new Date(today); d.setDate(today.getDate() + i); if (d.getDay() >= 2 && d.getDay() <= 6) dayList.push(d); }
+    const dsel = dayList[Math.min(S.day, dayList.length - 1)];
+    const days = dayList.map((d, i) => ({ wd: i === 0 && d.getDate() === new Date().getDate() ? 'hoje' : wd[d.getDay()], n: d.getDate(), m: mo[d.getMonth()], cls: i === S.day ? 'day on' : 'day', pick: () => this.setState({ day: i, time: null }) }));
+    const hash = (s) => { let h = 7; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) % 997; return h; };
+    const ids = S.pro === 'any' ? eligible.map((e) => e.id) : [S.pro];
+    const nowMin = new Date().getHours() * 60 + new Date().getMinutes();
+    const isToday = dsel && dsel.toDateString() === new Date().toDateString();
+    const slots = [];
+    for (let m = 8 * 60; m <= 18 * 60; m += 30) {
+      const time = String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+      const past = isToday && m <= nowMin;
+      const busy = past || ids.every((id) => hash(id + (dsel ? dsel.toDateString() : '') + time) % 3 === 0);
+      slots.push({ time, busy, cls: S.time === time ? 'slot on' : 'slot', pick: () => this.setState({ time }) });
+    }
+    const proName = S.pro === 'any' ? 'Qualquer profissional' : (team.find((t) => t.id === S.pro) || {}).name || '';
+    const steps = ['Serviço', 'Profissional', 'Data e horário', 'Revisão'].map((label, i) => ({ label, n: S.step > i + 1 ? '✓' : String(i + 1), cls: S.step === i + 1 ? 'st now' : S.step > i + 1 ? 'st ok' : 'st' }));
+    const reviews = [
+      { name: 'Rita D.', text: 'Minha filha fez o dia de noiva e foi perfeito. Cabelo e maquiagem durou a festa toda e atendimento de qualidade.' },
+      { name: 'Ana Carolina B.', text: 'Salão maravilhoso e completo. Profissionais atenciosas, queridas e extremamente competentes! Um ambiente impecável, organizado, e acolhedor.' },
+      { name: 'Anna Beatriz I.', text: 'Fiz um penteado e maquiagem para minha formatura, sai muito satisfeita, como todas as vezes.' }
+    ];
+    const dots = reviews.map((r, i) => ({ label: 'Avaliação de ' + r.name, cls: i === S.rev ? 'dot on' : 'dot', pick: () => this.setState({ rev: i }) }));
+    return {
+      cats, cur, list, pros, days, slots, steps, dots, rev: reviews[S.rev],
+      setSec: (el) => { this.sec = el; },
+      ratingTxt: (4.7 * S.rp).toFixed(1).replace('.', ','), countTxt: String(Math.round(123 * S.rp)), starW: (94 * S.rp).toFixed(1) + '%',
+      summary: 'Selecionado: ' + sel[0] + ' · ' + sel[1],
+      svcName: sel[0], svcLine: sel[0] + ' · ' + sel[1], proName, time: S.time,
+      dateLabel: dsel ? wd[dsel.getDay()] + ', ' + dsel.getDate() + ' de ' + mo[dsel.getMonth()] : '',
+      s1: S.step === 1, s2: S.step === 2, s3: S.step === 3, s4: S.step === 4, s5: S.step === 5,
+      noPro: !S.pro, noTime: !S.time, noData: !(S.name.trim().length > 1 && S.phone.replace(/\D/g, '').length >= 10),
+      name: S.name, phone: S.phone, code: S.code,
+      go1: () => this.setState({ step: 1 }), go2: () => this.setState({ step: 2 }), go3: () => this.setState({ step: 3 }), go4: () => this.setState({ step: 4 }),
+      onName: (e) => this.setState({ name: e.target.value }), onPhone: (e) => this.setState({ phone: e.target.value }),
+      fill: () => this.setState({ name: 'Cliente Demonstração', phone: '(19) 99999-0000' }),
+      confirm: () => this.setState({ step: 5, code: 'VK-' + String(1000 + hash(S.svc + S.pro + S.time + S.day) * 9).slice(0, 4) }),
+      restart: () => this.setState({ step: 1, pro: null, time: null, day: 0, name: '', phone: '', code: '' })
+    };
+  }
+}
+
+mount(Component, document.getElementById('tpl'), document.getElementById('app'));
+</script>
+</body>
+</html>
